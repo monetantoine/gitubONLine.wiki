@@ -1,10 +1,8 @@
-
-
 ##Mises-en pratique :
 
 - Notre non de domaine : wt10.ephec-ti.be
 - Notre enregistrement mail sur le Dns : mail.wt10.ephec-ti.be
-- Notre image de base : Ubuntu 
+- Notre image de base : Ubuntu
 - Notre container :
 
     -docker run -itd --name=Mail -p 25:25 -p 143:143 -p 465:465 -p 587:587 -p 993:993 -p 4190:4190 \
@@ -39,19 +37,19 @@
 
 ##Tests 
 
-    - ###Pour tester si la recherche de domaine fonctionne bien : (1 = oui)
+    - Pour tester si la recherche de domaine fonctionne bien : (1 = oui)
           
            - postmap -q wt10.ephec-ti.be mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
 
-    - ###Pour vérifier si la boite mail existe : (reponse 1 = oui)
+    - Pour vérifier si la boite mail existe : (reponse 1 = oui)
      
            - postmap -q nour-eddine@wt10.ephec-ti.be mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
 
-    - ###Pour vérifier si les abuses existent bien : inverse alias en réponse 
+    - Pour vérifier si les abuses existent bien : inverse alias en réponse 
 
            - postmap -q abuse@wt10.ephec-ti.be mysql:/etc/postfix/mysql-virtual-alias-maps.cf
 
-    - ###Pour vérifier si l’envois de mail marche 
+    - Pour vérifier si l’envois de mail marche 
         
 ##A.La commande d’envois 
 
