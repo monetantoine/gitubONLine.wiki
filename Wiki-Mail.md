@@ -5,17 +5,17 @@
 - Notre image de base : Ubuntu
 - Notre container :
 
-    -docker run -itd --name=Mail -p 25:25 -p 143:143 -p 465:465 -p 587:587 -p 993:993 -p 4190:4190 \
-    -v /home/github/Mail/Logs:/var/log \
-    -v /home/github/Mail/MySQL:/var/lib/mysql \
-    -v /home/github/Mail/Mail:/var/mail \
-    -v /home/github/Mail/MailServer:/etc/pki/tls/mailserver \
-    -v /home/github/Mail/postfix:/etc/postfix \
-    -v /home/github/Mail/www:/var/www \
-    -v /home/github/Mail/apache2:/etc/apache2 \
-    -v /home/github/Mail/ssl:/etc/ssl \
-    -v /home/github/Mail/dovecot:/etc/dovecot \
- ubuntu:latest
+    * docker run -itd --name=Mail -p 25:25 -p 143:143 -p 465:465 -p 587:587 -p 993:993 -p 4190:4190 \
+    * -v /home/github/Mail/Logs:/var/log \
+    * -v /home/github/Mail/MySQL:/var/lib/mysql \
+    * -v /home/github/Mail/Mail:/var/mail \
+    * -v /home/github/Mail/MailServer:/etc/pki/tls/mailserver \
+    * -v /home/github/Mail/postfix:/etc/postfix \
+    * -v /home/github/Mail/www:/var/www \
+    * -v /home/github/Mail/apache2:/etc/apache2 \
+    * -v /home/github/Mail/ssl:/etc/ssl \
+    * -v /home/github/Mail/dovecot:/etc/dovecot \
+ * ubuntu:latest
 
 ##Installation des differents paquets :
 
