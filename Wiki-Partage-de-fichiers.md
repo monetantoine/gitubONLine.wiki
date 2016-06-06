@@ -1,6 +1,7 @@
 ##Fichier de config :
  
     - /etc/samba/smb.conf
+
 ##Fichier d partage : 
 
     - /home/PartageDeFichier
@@ -53,7 +54,7 @@ server string = %h server (Samba, Ubuntu)
  * Write list = Nour-Eddine
 
 
-##Création d’une section spécifique autorisant le partage Windows
+##Création d’une section spécifique autorisant le partage Windows :
 
     * [public] path=/etc/samba/Nour-Eddine #chemin du repertoire 
     * comment= C'est le dossier de travail de Nour-Eddine //description de partage 
